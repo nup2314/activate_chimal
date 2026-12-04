@@ -18,7 +18,7 @@
   {% block estilos %}{% endblock %}
 </head>
 <body data-seccion="{% block seccion %}general{% endblock %}" class="{% block clase_body %}{% endblock %}">
-<a class="saltar" href="#contenido">Saltar al contenido</a>
+<a class="saltar" href="#contenido">Skip to content</a>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <defs>
@@ -70,9 +70,9 @@
 </svg>
 
 <header class="barra-superior">
-  <a class="marca" href="{{ url_for('main.inicio') }}" aria-label="Activate + Chimal, ir al inicio">
+  <a class="marca marca--vertical" href="{{ url_for('main.inicio') }}" aria-label="Activate Chimal, ir al inicio">
     <img class="marca-logo" src="{{ url_for('static', filename='img/mascota-cara.png') }}" width="36" height="36" alt="">
-    <span class="marca-texto">Activate <b>+</b> Chimal</span>
+    <span class="marca-texto">ACTIVATE+CHIMAL</span>
   </a>
   {% if usuario_actual %}
   <button class="btn-icono" id="abrir-menu" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu-lateral">{{ icono('menu') }}</button>
