@@ -122,9 +122,3 @@ Arquitectura en tres piezas, sin código duplicado:
 **Agregar una opción nueva** (por ejemplo una textura): 1) añade su `id` a la sección `textura` del esquema; 2) dibújala en la tabla `TEXTURAS` de `avatar-core.js`. La interfaz, la validación y la miniatura salen solas. La prueba `test_toda_opcion_del_esquema_esta_dibujada...` avisa si olvidas el paso 2.
 
 **Agregar un astro nuevo** (por ejemplo Ceres): añade su `id` a la sección `astro` y su receta en `presets_astro` del esquema (colores, textura, anillos, lunas y atmósfera). No hace falta tocar `avatar-core.js`; solo el Sol (`sol`) y el asteroide (`asteroide`) tienen un dibujo especial. La prueba `test_cada_astro_predefinido_es_valido` revisa que la receta sea válida.
-
-**Cómo funcionan los astros:** al elegir uno en el creador se aplican sus colores, textura, anillos, lunas y atmósfera reales (Saturno con anillos, la Tierra con su Luna, Júpiter con su gran mancha...); después se puede cambiar cada detalle. El botón de dado crea un astro real al azar o, a veces, un mundo inventado.
-
-La configuración se guarda como JSON en la tabla `avatar_config` (la tabla anterior `avatares` ya no se usa y puede borrarse).
-
-**Avatares guardados antes del cambio** (los de persona: piel, cabello, ropa...): sus campos ya no existen, así que `avatar_config.normalizar` los descarta y se muestran como el astro por defecto (la Tierra con su Luna) hasta que la persona los vuelva a editar. No hace falta migrar la base de datos.
